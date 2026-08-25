@@ -1,0 +1,4 @@
+com\unidad1\pro4u1\controller\AlbumController.class
+com\unidad1\pro4u1\domain\Albums.class
+com\unidad1\pro4u1\Pro4u1Application.class
+com\unidad1\pro4u1\service\AlbumsService.class
